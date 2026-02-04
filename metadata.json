@@ -1,0 +1,5 @@
+{
+  "name": "FreshCheck AI",
+  "description": "An intelligent food quality assistant that uses computer vision to analyze freshness, ripeness, and quality of your food photos instantly.",
+  "requestFramePermissions": []
+}
